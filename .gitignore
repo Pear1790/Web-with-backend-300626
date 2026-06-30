@@ -1,0 +1,24 @@
+# IDE / editor
+.vs/
+.idea/
+*.iml
+*.user
+*.suo
+
+# Build outputs
+**/bin/
+**/obj/
+**/node_modules/
+**/dist/
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/coverage/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
